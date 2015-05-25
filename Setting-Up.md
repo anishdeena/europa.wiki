@@ -16,3 +16,7 @@ export VIRTUALENVWRAPPER_PYTHON=`which python3`
 source /usr/local/bin/virtualenvwrapper.sh
 
 5. Create a virtual environment using mkvirtualenv -p python3 europa. Note the -p python3 option to direct it to use python 3.4 instead of the system python 2.7
+
+6. Follow this for setting up a production ready environment:
+
+http://www.jeffknupp.com/blog/2013/12/18/starting-a-django-16-project-the-right-way/
