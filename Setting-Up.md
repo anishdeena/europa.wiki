@@ -20,3 +20,7 @@ source /usr/local/bin/virtualenvwrapper.sh
 6. Follow this for setting up a production ready environment:
 
 http://www.jeffknupp.com/blog/2013/12/18/starting-a-django-16-project-the-right-way/
+
+7. Enter this to start europa
+
+django-admin.py startproject europa
